@@ -4,14 +4,12 @@
 int main()
 {
     // declare  variable, set its value to 1
-
+    int n = 1;
     // create a while loop that runs while the variable is less than or equal to 20
+    while(n<=20)
     {
-
-        // increment the variable by 1
-
-        // print the value of the variable
-
+        printf("%d\n", n);
+        n++;
     } //this is the end of the body of the while loop, it keeps looping back to the while statement, while the condition is true
 
     // you can put breakpoints on the closing curly brace of the while loop to see how it loops back to the while statement and checks the condition again
@@ -21,6 +19,27 @@ int main()
     // when the code stopped at a line you can evaluate the next line by clicking the "step over" button (or pressing F10)
     // you can also hover your mouse over variables to see their values
     // you can stop the debugging session by clicking the red square button or resuming the program (green triangle button) or restarting the debugging session (green circular arrow button)
+    printf("\n");
+    for (int i = 1; i <= 20; i++)
+    {
+        printf("%d\n", i);
+    }
+
+    printf("\n");
+    int l, u;
+    printf("Lower and upper bound (l-u): ");
+    scanf_s("%d-%d", &l,&u);
+    int x=0;
+    if (l>u)
+    {
+        x=l;
+        l = u;
+        u = x;
+    }
+    for (int i = l; i <= u; i++)
+    {
+        printf("%d\n", i);
+    }
     return 0;
 }
 
